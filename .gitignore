@@ -1,0 +1,25 @@
+node_modules/
+.next/
+.nextbuild/
+.nextdev/
+out/
+logs/
+*.log
+
+# 真实配置含 API Key，禁止入库
+data/config.json
+
+# 生成产物
+output/
+quick_output/
+test_output/
+*.png
+*.jpg
+*.mp4
+
+# 本地环境与编辑器
+.env
+.env.local
+.DS_Store
+.vscode/
+.idea/

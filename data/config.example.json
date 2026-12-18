@@ -1,0 +1,7 @@
+{
+  "baseUrl": "https://api.deepseek.com",
+  "apiKey": "YOUR_DEEPSEEK_API_KEY",
+  "model": "deepseek-chat",
+  "comfyUrl": "http://127.0.0.1:8188",
+  "outputDir": "./output"
+}
